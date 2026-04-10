@@ -1,0 +1,24 @@
+{
+  "name": "notetaker-buddy",
+  "version": "1.0.0",
+  "description": "Full-stack notetaking app with audio recording, AI summarization, and Google Calendar integration",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+
+    "start": "cd server && npm start",
+
+    "daemon:start": "npx pm2 start ecosystem.config.js",
+    "daemon:start:dev": "npx pm2 start ecosystem.config.js --env development",
+    "daemon:stop": "npx pm2 stop notetaker-server",
+    "daemon:restart": "npx pm2 restart notetaker-server",
+    "daemon:reload": "npx pm2 reload notetaker-server",
+    "daemon:delete": "npx pm2 delete notetaker-server",
+    "daemon:status": "npx pm2 status",
+    "daemon:logs": "npx pm2 logs notetaker-server",
+    "daemon:logs:err": "npx pm2 logs notetaker-server --err",
+    "daemon:monit": "npx pm2 monit"
+  }
+}

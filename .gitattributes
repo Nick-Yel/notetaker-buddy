@@ -1,0 +1,13 @@
+# Normalize line endings to LF on commit, checkout as-is on Windows
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binaries — no line ending conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.webm binary
+*.mp3 binary
+*.wav binary

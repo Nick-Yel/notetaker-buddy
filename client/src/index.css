@@ -1,0 +1,66 @@
+/* Base styles - Tailwind handles most styling via CDN */
+
+/* Ensure body fills viewport */
+html, body, #root {
+  height: 100%;
+  min-height: 100vh;
+}
+
+/* Textarea auto-resize */
+textarea {
+  resize: vertical;
+}
+
+/* Focus ring consistency */
+:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Prose-like content */
+.prose-content p {
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+}
+.prose-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.prose-content li {
+  margin-bottom: 0.25rem;
+}
+
+/* Recording waveform animation */
+@keyframes wave {
+  0%, 100% { height: 4px; }
+  50% { height: 20px; }
+}
+
+.wave-bar {
+  width: 3px;
+  background: currentColor;
+  border-radius: 2px;
+  animation: wave 0.8s ease-in-out infinite;
+}
+
+.wave-bar:nth-child(1) { animation-delay: 0s; }
+.wave-bar:nth-child(2) { animation-delay: 0.1s; }
+.wave-bar:nth-child(3) { animation-delay: 0.2s; }
+.wave-bar:nth-child(4) { animation-delay: 0.3s; }
+.wave-bar:nth-child(5) { animation-delay: 0.4s; }
+.wave-bar:nth-child(6) { animation-delay: 0.3s; }
+.wave-bar:nth-child(7) { animation-delay: 0.2s; }
+.wave-bar:nth-child(8) { animation-delay: 0.1s; }
+
+/* Card hover effect */
+.card-hover {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card-hover:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transform: translateY(-1px);
+}
+.dark .card-hover:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
